@@ -1,0 +1,176 @@
+:root {
+  --bs-blue: #0d6efd;
+  --bs-indigo: #6610f2;
+  --bs-purple: #6f42c1;
+  --bs-lightGreen: #009999;
+  --bs-darkGreen: #006666;
+  --bs-pink: #d63384;
+  --bs-red: #dc3545;
+  --bs-orange: #fd7e14;
+  --bs-yellow: #ffc107;
+  --bs-green: #198754;
+  --bs-teal: #20c997;
+  --bs-cyan: #0dcaf0;
+  --bs-white: #fff;
+  --bs-gray: #6c757d;
+  --bs-gray-dark: #343a40;
+  --bs-primary: #0d6efd;
+  --bs-secondary: #6c757d;
+  --bs-success: #198754;
+  --bs-info: #0dcaf0;
+  --bs-warning: #ffc107;
+  --bs-danger: #dc3545;
+  --bs-light: #f8f9fa;
+  --bs-dark: #212529;
+}
+
+.ConImage {
+  height: 570px;
+  width: 100%;
+  background-image: url('../images/5124556.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.ConOverlay {
+  background-color: rgba(0, 153, 153, 0.57);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  color: white;
+}
+
+.ConOverlay>p {
+  font-size: 66px;
+  font-weight: 400;
+  padding-bottom: 80px;
+  margin: 0;
+}
+
+.ConText {
+  /* color: #07367e;
+  border: 2px solid rgb(10, 10, 10); */
+  padding: 20px;
+  margin-top: 0;
+  background-color: var(--bs-white);
+  position: relative;
+  z-index: 2;
+
+}
+
+.Conaddress {
+  color: #07367e;
+  /* border: 2px solid rgb(233, 50, 50); */
+  display: flex;
+  padding: 8px;
+
+  margin: 5px;
+  box-shadow: 0 4px 8px rgba(0, 102, 102, 0.5);
+  border: 1px solid #006666;
+  border-radius: 5px;
+  height: 100%;
+}
+
+.addreddrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.addreddrow>.Conaddress>span {
+  color: #212529;
+  font-style: bold;
+  font-weight: 700px;
+  font-size: medium;
+  display: block;
+}
+
+.addreddrow>.Conaddress>p {
+  color: var(--bs-blue);
+  font-style: italic;
+}
+
+
+.inputText {
+  /* background-color: #009999; */
+  color: #343a40;
+  border: #6610f2;
+  /* border: 2px solid black; */
+  margin: 5px;
+}
+
+.row {
+  text-align: center;
+
+}
+
+.row>p {
+  font-size: 35px;
+  font-weight: 600;
+  padding-bottom: 15px;
+  margin: 0;
+  color: var(--bs-dark);
+}
+
+.row>p>span {
+  color: #343a40;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.inputText>input,
+textarea {
+  color: #343a40;
+  font-size: 15px;
+  font-weight: 400;
+  text-align: left;
+  padding: 10px;
+  display: flex;
+  width: 100%;
+  border-radius: 7px;
+  border-style: none;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+input:focus,
+textarea:focus {
+  box-shadow: 0 4px 8px rgba(0, 102, 102, 0.5);
+  border: 1px solid #006666;
+  /* optional for better visual */
+  outline: none;
+  /* optional to remove default focus outline */
+}
+
+.ConbtnContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+
+}
+
+.ConbtnContainer>.Conbtn {
+  font-size: 18px;
+  padding: 6px 12px;
+  width: 100%;
+  border: none;
+  background-color: var(--bs-lightGreen);
+  color: var(--bs-white);
+  border-radius: 5px;
+  font-style: bold;
+  font-weight: 500px;
+  margin-left: 10px;
+
+}
+
+.Conbtn:hover {
+  background-color: var(--bs-darkGreen);
+  box-shadow: 0 4px 8px rgba(0, 102, 102, 0.9);
+}

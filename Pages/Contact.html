@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Brainstar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="../CSS/Contact.css">
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="stylesheet" href="../CSS/FooterStyle.css">
+</head>
+<!-- header code  -->
+<nav class="navbar navbar-expand-sm  header ">
+  <div class="container-fluid">
+    <!-- logo image  -->
+    <a href="#" class="navbar-brand">
+      <img src="../images/LogoImage.png" alt="Logo" />
+    </a>
+
+    <!-- responsive navbar  -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar"
+      aria-controls="collapsibleNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a href="../index.html" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">About </a>
+        </li>
+        <li class="nav-item">
+          <a href="Product.html" class="nav-link">Products </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">Services </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">Partners</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">Blog</a>
+        </li>
+        <li class="nav-item">
+          <a href="Contact.html" class="nav-link">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- contact code  -->
+
+<body>
+  <div class="container-fluid ConImage">
+    <div class="ConOverlay">
+      <p>Contact us </p>
+    </div>
+
+  </div>
+
+
+
+  <div class="container-fluid ConText">
+    <div class="row justify-content-center align-items-center">
+      <p> Contact us <br> <span> Enter your details for any query. Our team will contact you. </span> </p>
+
+
+
+      <!-- <div class="addreddrow row">
+          <div class="col-md-3 col-sm-12 Conaddress">
+                <span>ADDRESS: </span>
+                <P>198 West 21th Street, Suite 721 New York NY 10016</P>
+          </div>
+
+            <div class="col-md-3 col-sm-12 Conaddress">
+               <span>EMAIL: </span>
+                <P class="linkcolor">info@yoursite.com</P>
+          </div>
+
+            <div class="col-md-3 col-sm-12 Conaddress">
+                <span>PHONE: </span>
+                 <P class="linkcolor">+1235 2355 98</P>
+          </div>
+      </div> -->
+
+
+      <!-- <div class="col-md-8 col-lg-6 col-sm-10"> -->
+      <form id="contactForm" class="row g-3 needs-validation" novalidate>
+        <div class="col-md-6 col-sm-12 inputText ">
+          <input type="text" placeholder="Your Name" id="Name" class="Name" required>
+        </div>
+
+        <div class="col-md-6 col-sm-12 inputText ">
+          <input type="tel" placeholder="Your Phone " id="Phone" class="Phone" required>
+        </div>
+
+        <div class="col-md-6 col-sm-12 inputText ">
+          <input type="email" placeholder="Your Email" id="Email" class="Email" required>
+        </div>
+
+        <div class="col-md-6 col-sm-12 inputText ">
+          <input type="text" placeholder="subject" id="Subject" class="Subject" required>
+        </div>
+
+        <div class="col-md-6 col-sm-12 inputText ">
+          <textarea name="Query" id="Query" cols="44" rows="5" placeholder="Query" class="Query"
+            value="Query"></textarea>
+        </div>
+
+
+        <div class=" col-md-6 col-sm-12 ConbtnContainer">
+          <button class="  Conbtn " type="submit">Send message </button>
+          <button class="  Conbtn " type="reset">reset </button>
+        </div>
+
+      </form>
+      <!-- </div> -->
+
+    </div>
+  </div>
+
+
+  <!-- footer code  -->
+  <div class="container-fluid footer">
+    <div class="row align-items-center footer-row">
+
+      <!-- Address on the left -->
+      <div class="col-12 col-md-4 address">
+        <h3>Address</h3>
+        <p>
+          address
+        </p>
+      </div>
+
+      <!-- Social media icons in the center -->
+      <div class="col-12 col-md-4 footerContent text-center">
+        <div class="social-icons">
+          <div class="social-item">
+            <i class="fa-brands fa-whatsapp social-icon"></i>
+            <span>WhatsApp</span>
+          </div>
+          <div class="social-item">
+            <i class="fa-brands fa-instagram social-icon"></i>
+            <span>Instagram</span>
+          </div>
+          <div class="social-item">
+            <i class="fa-brands fa-twitter social-icon"></i>
+            <span>Twitter</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Empty space or other content on the right (optional) -->
+      <div class="col-12 col-md-4"></div>
+
+    </div>
+  </div>
+
+
+  <script src="JS/contactForm.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

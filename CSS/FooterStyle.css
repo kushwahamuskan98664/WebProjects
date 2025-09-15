@@ -1,0 +1,77 @@
+:root{
+    --bs-blue: #0d6efd;
+  --bs-indigo: #6610f2;
+  --bs-purple: #6f42c1;
+  --bs-lightGreen: #009999 ;
+  --bs-darkGreen: #006666;
+  --bs-pink: #d63384;
+  --bs-red: #dc3545;
+  --bs-orange: #fd7e14;
+  --bs-yellow: #ffc107;
+  --bs-green: #198754;
+  --bs-teal: #20c997;
+  --bs-cyan: #0dcaf0;
+  --bs-white: #fff;
+  --bs-gray: #6c757d;
+  --bs-gray-dark: #343a40;
+  --bs-primary: #0d6efd;
+  --bs-secondary: #6c757d;
+  --bs-success: #198754;
+  --bs-info: #0dcaf0;
+  --bs-warning: #ffc107;
+  --bs-danger: #dc3545;
+  --bs-light: #f8f9fa;
+  --bs-dark: #212529;
+}
+.footer {
+    background-color: var(--bs-gray-dark);
+    color: var(--bs-lightGreen);
+    margin-top: 30px;
+    padding: 40px 20px;
+}
+
+.footer-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.address {
+    text-align: left;
+    padding: 10px;
+    color: var(--bs-lightGreen);
+}
+
+/* .footerContent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+} */
+
+.social-icons {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+.social-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--bs-lightGreen);
+}
+
+.social-icon {
+    font-size: 2rem;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.social-icon:hover {
+    color: #8beeee;
+}
+.social-item span {
+    font-size: 0.9rem;
+}
